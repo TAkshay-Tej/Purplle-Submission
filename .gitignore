@@ -1,10 +1,11 @@
-store-intelligence/target/
-store-intelligence/.idea/
+*.mp4
+*.avi
+*.mov
 
-pipeline/__pycache__/
-pipeline/*.pyc
+*.pt
 
-*.log
-*.db
+events.jsonl
+__pycache__/
 
-.env
+target/
+.idea/
