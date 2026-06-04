@@ -1,0 +1,25 @@
+{
+  "store_id": "STORE_HYD_001",
+  "zones": [
+    {
+      "zone_id": "ENTRANCE",
+      "camera": "ENTRY_1",
+      "sku_zone": null
+    },
+    {
+      "zone_id": "ENTRANCE",
+      "camera": "ENTRY_2",
+      "sku_zone": null
+    },
+    {
+      "zone_id": "SALES_FLOOR",
+      "camera": "ZONE",
+      "sku_zone": "GENERAL"
+    },
+    {
+      "zone_id": "BILLING",
+      "camera": "BILLING_AREA",
+      "sku_zone": null
+    }
+  ]
+}

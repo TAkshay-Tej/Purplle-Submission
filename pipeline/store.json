@@ -1,0 +1,20 @@
+{
+  "STORE_BLR_002": {
+    "store_name": "Bangalore_Brigade_Road",
+    "zones": [
+      { "zone_id": "COSMETICS", "camera": "CAM_1", "sku_zone": "COSMETICS" },
+      { "zone_id": "MAKEUP",    "camera": "CAM_2", "sku_zone": "MAKEUP" },
+      { "zone_id": "ENTRANCE",  "camera": "CAM_3", "sku_zone": null },
+      { "zone_id": "BILLING",   "camera": "CAM_5", "sku_zone": null }
+    ]
+  },
+  "STORE_HYD_001": {
+    "store_name": "Hyderabad_Gachibowli",
+    "zones": [
+      { "zone_id": "ENTRANCE",    "camera": "ENTRY_1",      "sku_zone": null },
+      { "zone_id": "ENTRANCE",    "camera": "ENTRY_2",      "sku_zone": null },
+      { "zone_id": "SALES_FLOOR", "camera": "ZONE",         "sku_zone": "GENERAL" },
+      { "zone_id": "BILLING",     "camera": "BILLING_AREA", "sku_zone": null }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+store-intelligence/target/
+store-intelligence/.idea/
+
+pipeline/__pycache__/
+pipeline/*.pyc
+
+*.log
+*.db
+
+.env

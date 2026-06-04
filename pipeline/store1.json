@@ -1,0 +1,25 @@
+{
+  "store_id": "STORE_BLR_002",
+  "zones": [
+    {
+      "zone_id": "COSMETICS",
+      "camera": "CAM_1",
+      "sku_zone": "COSMETICS"
+    },
+    {
+      "zone_id": "MAKEUP",
+      "camera": "CAM_2",
+      "sku_zone": "MAKEUP"
+    },
+    {
+      "zone_id": "ENTRANCE",
+      "camera": "CAM_3",
+      "sku_zone": null
+    },
+    {
+      "zone_id": "BILLING",
+      "camera": "CAM_5",
+      "sku_zone": null
+    }
+  ]
+}
